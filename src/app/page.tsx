@@ -1,4 +1,5 @@
 import Navbar from "../app/components/Navbar";
+import Link from "next/link";
 
 export default function LuxeSalonLanding() {
   return (
@@ -37,13 +38,16 @@ export default function LuxeSalonLanding() {
 
             {/* Buttons */}
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap md:mt-10">
-              <button className="rounded-full bg-[#1e1a17] px-7 py-4 text-sm font-medium text-white shadow-xl transition-transform hover:scale-105 sm:px-8">
-                Explore Services
-              </button>
-
-              <button className="rounded-full border border-black/10 bg-white/80 px-7 py-4 text-sm font-medium backdrop-blur-md shadow-lg transition hover:bg-white sm:px-8">
-                View Lookbook
-              </button>
+              <Link href="/services">
+                <button className="rounded-full bg-[#1e1a17] px-7 py-4 text-sm font-medium text-white shadow-xl transition-transform hover:scale-105 sm:px-8">
+                  Explore Services
+                </button>
+              </Link>
+              <Link href="/gallery">
+                <button className="rounded-full border border-black/10 bg-white/80 px-7 py-4 text-sm font-medium backdrop-blur-md shadow-lg transition hover:bg-white sm:px-8">
+                  View Gallery
+                </button>
+              </Link>
             </div>
 
             {/* Stats */}
@@ -217,10 +221,11 @@ export default function LuxeSalonLanding() {
                 We design that feeling.
               </h2>
             </div>
-
-            <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
-              Book Appointment
-            </button>
+<Link href="/contact">
+              <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
+                Book Appointment
+              </button>
+            </Link>
           </div>
         </div>
       </section>

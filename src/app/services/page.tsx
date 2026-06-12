@@ -1,5 +1,5 @@
 import Navbar from "../components/Navbar";
-
+import Link from "next/link";
 export default function ServicesPage() {
   const services = [
     {
@@ -223,9 +223,11 @@ export default function ServicesPage() {
               </h2>
             </div>
 
-            <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
-              Book Consultation
-            </button>
+            <Link href="/contact">
+              <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
+                Book Consultation
+              </button>
+            </Link>
           </div>
         </div>
       </section>

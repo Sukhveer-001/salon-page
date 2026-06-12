@@ -1,7 +1,7 @@
 // app/contact/page.tsx
 
-import Navbar from '../components/Navbar'
-
+import Navbar from "../components/Navbar";
+import Link from "next/link";
 export default function ContactPage() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#f7f1eb] text-[#1d1a17]">
@@ -162,16 +162,16 @@ export default function ContactPage() {
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
               {[
                 {
-                  title: 'Studio Hours',
-                  content: 'Mon — Sat\n10:00 AM — 8:00 PM',
+                  title: "Studio Hours",
+                  content: "Mon — Sat\n10:00 AM — 8:00 PM",
                 },
                 {
-                  title: 'Location',
-                  content: 'Luxury Avenue,\nNew York City',
+                  title: "Location",
+                  content: "Luxury Avenue,\nNew York City",
                 },
                 {
-                  title: 'Contact',
-                  content: '+1 (800) 458 9032\nhello@veloura.com',
+                  title: "Contact",
+                  content: "+1 (800) 458 9032\nhello@veloura.com",
                 },
               ].map((item, i) => (
                 <div
@@ -209,13 +209,14 @@ export default function ContactPage() {
                 with atmosphere.
               </h2>
             </div>
-
-            <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
-              Explore Gallery
-            </button>
+            <Link href="/gallery">
+              <button className="w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:w-fit sm:px-10 sm:py-5 sm:text-base">
+                Explore Gallery
+              </button>
+            </Link>
           </div>
         </div>
       </section>
     </div>
-  )
+  );
 }

@@ -1,7 +1,7 @@
 // app/gallery/page.tsx
 
 import Navbar from "../components/Navbar";
-
+import Link from "next/link";
 export default function GalleryPage() {
   const gallery = [
     {
@@ -195,9 +195,11 @@ export default function GalleryPage() {
               light, texture, and emotion.
             </h2>
 
-            <button className="mt-10 w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:mt-12 sm:w-fit">
-              Explore Services
-            </button>
+            <Link href="/services">
+              <button className="mt-10 w-full rounded-full bg-white px-8 py-4 text-sm font-semibold text-black shadow-2xl transition-transform hover:scale-105 sm:mt-12 sm:w-fit">
+                Explore Services
+              </button>
+            </Link>
           </div>
         </div>
       </section>
